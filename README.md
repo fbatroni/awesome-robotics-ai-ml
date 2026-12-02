@@ -43,7 +43,7 @@ This list tracks high-signal opportunities and resources worth knowing about. Co
 
 *Online courses, tutorials, books, and structured learning paths.*
 
-- *Nothing here yet — [add the first one](#contributing)!*
+- **[Botstest](https://botstest.com/)** — Robotics learning roadmaps linked to robot model profiles, development tools, and datasets.
 
 ## Tools & Frameworks
 
